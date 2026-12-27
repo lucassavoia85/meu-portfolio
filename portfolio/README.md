@@ -42,8 +42,7 @@ Gere o build de produção (validação de TypeScript e bundle):
 Bash
 npm run build
 Deploy
-Publicado na Vercel 
-
+Publicado na Vercel: https://meu-portfolio-5bgm.vercel.app
 
 Contato
 GitHub: @lucassavoia85
