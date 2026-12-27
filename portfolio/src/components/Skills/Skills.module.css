@@ -1,0 +1,47 @@
+.skills{
+    padding: 5rem 1.5rem;
+    border-top: 1px solid var(--border);
+}
+.container{
+    max-width: 1100px;
+    margin: 0 auto;
+}
+.heading{
+    font-size: clamp( 1.75rem, 3.5vw, 2.25rem);
+    margin-bottom:  0.5rem;
+    color: var(--text);
+}
+.subtitle{
+    color: var(--muted);
+    margin-bottom: 2.5rem;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minimax(260px, 1fr));
+    gap: 1.6rem;
+}
+.card{
+    background-color: var(--surface);
+    border:1px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem;
+}
+.category{
+    font-size: 1.15rem;
+    color: var(--accent);
+    margin-bottom: 1rem;
+}
+.list{
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+.item{
+    font-size: 0.9rem;
+    color: var(--text);
+    background-color: var(--bg);
+    border: 1px solid var(--border);
+border-radius: 8px;
+padding: 0.35rem 0.75rem;
+}
