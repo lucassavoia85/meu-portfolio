@@ -1,75 +1,53 @@
-# React + TypeScript + Vite
+Markdown
+# Portfólio — Lucas Matheus Savoia Alves
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Portfólio pessoal de desenvolvimento **Front-End**, construído com **React**, **TypeScript**, **Vite** e **CSS Modules**, com arquitetura modular por componentes e dados centralizados para apresentação de projetos, habilidades e contato.
 
-Currently, two official plugins are available:
+## Seções e funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Navegação (`Navbar`)**: cabeçalho fixo com rolagem suave entre seções e menu hambúrguer responsivo no mobile.
+- **Apresentação (`Hero`)**: destaque inicial com chamadas diretas para projetos e contato.
+- **Sobre mim (`About`)**: resumo profissional, localização e cartões de base técnica e qualidade.
+- **Projetos (`Projects`)**: listagem dinâmica a partir de `src/data/projects.ts` (`compendio-dnd`, `lista-de-tarefas` e `todo-react-avancado`), com stack e links para repositórios.
+- **Habilidades (`Skills`)**: agrupamento por áreas (Front-End, Testes & Qualidade e Ferramentas & Fluxo).
+- **Contato (`Contact`)**: atalhos para GitHub, LinkedIn, e-mail e rodapé.
 
-## React Compiler
+## Tecnologias utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** + **TypeScript**
+- **Vite**
+- **CSS Modules**
+- **HTML5** & **CSS3** (variáveis CSS, Grid, Flexbox e responsividade)
+- **Git**, **GitHub** e **Vercel**
 
-## Expanding the ESLint configuration
+## Como rodar localmente
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+1. Clone o repositório:
+   ```bash
+   git clone [https://github.com/lucassavoia85/portfolio.git](https://github.com/lucassavoia85/portfolio.git)
+Acesse a pasta do projeto:
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Bash
+cd portfolio
+Instale as dependências:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+Bash
+npm install
+Inicie o servidor de desenvolvimento:
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+Bash
+npm run dev
+Gere o build de produção (validação de TypeScript e bundle):
 
-```
+Bash
+npm run build
+Deploy
+Publicado na Vercel 
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Contato
+GitHub: @lucassavoia85
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+LinkedIn: Lucas Matheus Savoia Alves
 
-```
+E-mail: lucas.savoia85@gmail.com
