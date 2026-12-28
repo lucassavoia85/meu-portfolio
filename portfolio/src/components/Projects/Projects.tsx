@@ -13,36 +13,46 @@ export function Projects() {
         <div className={styles.grid}>
           {projects.map((project) => (
             <article key={project.id} className={styles.card}>
-              <h3 className={styles.title}>{project.title}</h3>
-              <p className={styles.s}>{project.summary}</p>
-              <ul className={styles.stack} aria-label="Tecnologias ultilizadas">
-                {project.stack.map((tech) => (
-                  <li key={tech} className={styles.badge}>
-                    {tech}
-                  </li>
-                ))}
-              </ul>
-
-              <div className={styles.link}>
-                <a
-                  href={project.repoUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className={styles.link}
+              <img
+                src={project.image}
+                alt={`Captura de tela do projeto ${project.title}`}
+                className={styles.thumb}
+              />
+              <div className={styles.body}>
+                <h3 className={styles.title}>{project.title}</h3>
+                <p className={styles.summary}>{project.summary}</p>
+                <ul
+                  className={styles.stack}
+                  aria-label="Tecnologias utilizadas"
                 >
-                  Ver repositório
-                </a>
+                  {project.stack.map((tech) => (
+                    <li key={tech} className={styles.badge}>
+                      {tech}
+                    </li>
+                  ))}
+                </ul>
 
-                {project.demoUrl && (
+                <div className={styles.links}>
                   <a
-                    href={project.demoUrl}
+                    href={project.repoUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className={styles.linkSecondary}
+                    className={styles.link}
                   >
-                    Ver demo
+                    Ver repositório
                   </a>
-                )}
+
+                  {project.demoUrl && (
+                    <a
+                      href={project.demoUrl}
+                      target="_blank"
+                      rel="noreferrer"
+                      className={styles.linkSecondary}
+                    >
+                      Ver demo
+                    </a>
+                  )}
+                </div>
               </div>
             </article>
           ))}

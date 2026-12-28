@@ -25,10 +25,10 @@ export function Navbar() {
           type="button"
           className={styles.toggle}
           aria-expanded={menuOpen}
-          aria-label="Abrir ou fechar menu"
+          aria-label={menuOpen ? "Fechar menu" : "Abrir menu"}
           onClick={() => setMenuOpen((prev) => !prev)}
         >
-          {menuOpen ? "X" : "☰"}
+          {menuOpen ? "✕" : "☰"}
         </button>
 
         <ul className={`${styles.links} ${menuOpen ? styles.open : ""}`}>

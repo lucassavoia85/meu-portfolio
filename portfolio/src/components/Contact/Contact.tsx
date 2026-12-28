@@ -30,13 +30,13 @@ export function Contact() {
             <strong className={styles.value}>@lucassavoia85</strong>
           </a>
           <a
-            href="mailto:lucas.savoia85@gmail.com/"
+            href="mailto:lucas.savoia85@gmail.com"
             target="_blank"
             rel="noreferrer"
             className={styles.card}
           >
             <span className={styles.label}>E-mail</span>
-            <strong className={styles.value}>lucassavoia85</strong>
+            <strong className={styles.value}>lucas.savoia85@gmail.com</strong>
           </a>
         </div>
       </div>

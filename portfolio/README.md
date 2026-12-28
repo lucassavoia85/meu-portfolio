@@ -1,16 +1,15 @@
-Markdown
 # Portfólio — Lucas Matheus Savoia Alves
 
 Portfólio pessoal de desenvolvimento **Front-End**, construído com **React**, **TypeScript**, **Vite** e **CSS Modules**, com arquitetura modular por componentes e dados centralizados para apresentação de projetos, habilidades e contato.
 
 ## Seções e funcionalidades
 
-- **Navegação (`Navbar`)**: cabeçalho fixo com rolagem suave entre seções e menu hambúrguer responsivo no mobile.
-- **Apresentação (`Hero`)**: destaque inicial com chamadas diretas para projetos e contato.
+- **Navegação (`Navbar`)**: cabeçalho sticky com rolagem suave entre seções (`scroll-margin-top`) e menu hambúrguer responsivo no mobile.
+- **Apresentação (`Hero`)**: destaque inicial com foto de perfil, apresentação e chamadas diretas para projetos e contato.
 - **Sobre mim (`About`)**: resumo profissional, localização e cartões de base técnica e qualidade.
-- **Projetos (`Projects`)**: listagem dinâmica a partir de `src/data/projects.ts` (`compendio-dnd`, `lista-de-tarefas` e `todo-react-avancado`), com stack e links para repositórios.
+- **Projetos (`Projects`)**: listagem dinâmica a partir de `src/data/projects.ts` (`compendio-dnd`, `lista-de-tarefas` e `todo-react-avancado`), com capturas de tela, stack, repositórios e demos.
 - **Habilidades (`Skills`)**: agrupamento por áreas (Front-End, Testes & Qualidade e Ferramentas & Fluxo).
-- **Contato (`Contact`)**: atalhos para GitHub, LinkedIn, e-mail e rodapé.
+- **Contato (`Contact`)**: atalhos para GitHub, LinkedIn, e-mail (`mailto:`) e rodapé.
 
 ## Tecnologias utilizadas
 
@@ -23,28 +22,28 @@ Portfólio pessoal de desenvolvimento **Front-End**, construído com **React**, 
 ## Como rodar localmente
 
 1. Clone o repositório:
-   ```bash
-   git clone [https://github.com/lucassavoia85/portfolio.git](https://github.com/lucassavoia85/portfolio.git)
-Acesse a pasta do projeto:
 
-Bash
-cd portfolio
-Instale as dependências:
+```bash
+git clone https://github.com/lucassavoia85/meu-portfolio.git
 
-Bash
+#Acesse a pasta do projeto:
+cd meu-portfolio
+
+#Instale as dependências:
 npm install
-Inicie o servidor de desenvolvimento:
 
-Bash
+#Inicie o servidor de desenvolvimento:
 npm run dev
-Gere o build de produção (validação de TypeScript e bundle):
 
-Bash
+#Gere o build de produção (validação de TypeScript e bundle):
 npm run build
-Deploy
+
+```
+
+## Deploy
 Publicado na Vercel: https://meu-portfolio-5bgm.vercel.app
 
-Contato
+## Contato
 GitHub: @lucassavoia85
 
 LinkedIn: Lucas Matheus Savoia Alves

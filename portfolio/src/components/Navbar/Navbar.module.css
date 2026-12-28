@@ -9,14 +9,14 @@
 .nav{
     max-width: 1100px;
     margin: 0 auto; 
-    padding: 0.5rem 1rem;
+    padding: 1rem 1.5rem;
     display: flex;
     align-items: center;
     justify-content: space-between;
 }
 
 .brand{
-    font-size: 1.5rem;
+    font-size: 1.15rem;
     font-weight: 700;
     color: var(--accent);
 }
@@ -27,7 +27,8 @@
     border: 1px solid var(--border);
     border-radius: 6px;
     color: var(--text);
-    font-size: 1.15rem 0.5rem;
+    font-size: 1.25rem;
+    padding: 0.25rem 0.6rem;
     cursor: pointer;
 }
 .links{
@@ -45,12 +46,13 @@
     color: var(--accent);
 }
 
-@media ( max-width: 768px) {
-.toggle{
+@media (max-width: 768px) {
+  .toggle {
     display: block;
-}
-.links{
-    display: inline;
+  }
+
+  .links {
+    display: none;
     position: absolute;
     top: 100%;
     left: 0;
@@ -60,8 +62,9 @@
     flex-direction: column;
     padding: 1rem 1.5rem;
     gap: 1rem;
-}
-}
-.open{
+  }
+
+  .links.open {
     display: flex;
+  }
 }
